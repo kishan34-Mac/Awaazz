@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0c0a16" />
+  <defs>
+    <linearGradient id="awaaz-grad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff4f8b" />
+      <stop offset="50%" stop-color="#6a4dff" />
+      <stop offset="100%" stop-color="#19c9d9" />
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="22" stroke="url(#awaaz-grad)" stroke-width="2.5" stroke-opacity="0.45" />
+  <circle cx="32" cy="32" r="14" stroke="url(#awaaz-grad)" stroke-width="2.5" stroke-opacity="0.75" />
+  <path
+    d="M18 32c2.5-9 5.5-9 8 0s5.5 13 8 0 5.5-10 8 0 4 4 4 0"
+    stroke="url(#awaaz-grad)"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
